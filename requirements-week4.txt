@@ -1,0 +1,3 @@
+# Add these to the requirements.txt you already have
+pytest>=8.0
+httpx>=0.27          # TestClient needs this; FastAPI does not install it for you
